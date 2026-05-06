@@ -1,0 +1,449 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+\usepackage{setspace}
+\usepackage{graphicx}
+\usepackage{fancyhdr}
+\usepackage[export]{adjustbox}
+\usepackage{booktabs}
+\usepackage{times}
+\usepackage{amsmath}
+\usepackage[style=ieee]{biblatex}
+\addbibresource{references.bib}  
+\usepackage[table,xcdraw]{xcolor}
+\usepackage[margin=2cm]{geometry}
+\usepackage{listings} 
+\usepackage{xcolor}
+\usepackage{subcaption}
+\usepackage{setspace}
+\lstset{breaklines}%自动将长的代码行换行排版
+\lstset{extendedchars=false}%解决代码跨页时，章节标题，页眉等汉字不显示的问题
+\usepackage{CJK}
+\usepackage{titling}
+\usepackage[backend=biber, style=apa]{biblatex}
+\setlength\bibitemsep{1em} % Adjust the space between bibliography items
+\usepackage{cleveref}
+\renewcommand*{\bibfont}{\large} % Adjust the font size of the bibliography
+\addbibresource{references.bib}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage[final]{pdfpages}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[LE,RO]{\thepage}
+
+\title{{\textsc{The Alleviative Effects of Isoorientin on the Progression of Alzheimer's Disease through Regulating Nt5c1a-related Pathway in a Model of Murine}}}
+\author{\Large  Zhang Jiashu, Shi Haokun, Zhao Shuhan}
+\date{Shanghai Pinghe School }
+
+\begin{document}
+
+\begin{titlingpage}
+\centering
+\maketitle
+\textbf{Keywords}: Alzhemier's disease, Bamboo leaves flavonoid, Isoorientin, Nt5c1a
+\section*{Abstract}
+Alzheimer's disease (AD) is a progressive brain disorder marked by memory loss and cognitive deterioration. This debilitating condition holds significant ramifications for biologic entities, fundamentally affecting brain functions. In the present socio-economic context, AD presents a myriad of challenges and results in substantial losses. Regrettably, at this stage, no specific therapeutic agents can completely cure or halt its progression, emphasizing the urgent need for in-depth investigations. Isoorientin, a primary flavonoid found in bamboo leaves, exhibits multiple bioactive properties, including antioxidant and neuroprotective effects, showing promise in treating Alzheimer's Disease (AD) by interacting with key proteins. Utilizing a double transgenic mice model, we aim to replicate the early to mid-stage characteristics of AD. The intervention was then made using the bamboo leaves flavonoid (isoorientin). This was followed by proteomics sequencing, and data obtained was then subjected to meticulous analysis to identify functional proteins. Finally, biochemical methods, such as qPCR and WB was utilized to further validate to confirm our findings. Our findings underscore the significant therapeutic benefits of nano-embedded isoorientin in AD. This compound exhibits promise in modulating neuronal responses, interfering with Abeta adhesion properties, and notably, in modulating the expression of Nt5c1a, a protein implicated in AD pathology. The study exemplifies the synergy between ancient TCM wisdom and modern biomedical research, illuminating promising avenues for future exploration in neurodegenerative disease treatment through regulating .
+\end{titlingpage}
+
+\newpage
+\tableofcontents
+\newpage
+
+\section{Introduction}
+As a progressive and fatal neurodegenerative disease, Alzheimer's Disease (AD) is one of the most daunting medical mysteries, which is characterized by a decline in cognitive function and typically initiates memory impairment. As AD gradually progresses, it brings about increasingly severe memory loss, confusion, and other symptoms that drastically affect human's ability to function independently\cite{Reitz2011}. 
+\vspace{\baselineskip}
+\\However, the etiology of AD remains elusive, and it is generally agreed upon as a multifactorial condition. As exsited reference elucidates, the pathology is most notable for two features, extracellular amyloid-beta (A$\beta$) deposition and intracellular tau hyperphosphorylation (p-tau)\cite{Busche2020}. While numerous theories attempt to explain AD pathogenesis, two particularly notable ones are the amyloid cascade hypothesis and the cholinergic hypothesis\cite{Breijyeh2020}. The amyloid cascade hypothesis posits that a buildup of A$\beta$ in the brain is the main catalyst for AD development. Notably, when the A$\beta$42/A$\beta$40 ratio increases, it prompts the creation of A$\beta$ amyloid fibrils. These fibrils, in turn, can cause neurotoxic effects and stimulate tau pathology, eventually leading to neural degeneration and memory impairment\cite{Hardy2002}. As a key microtubule-associated protein, Tau is instrumental in ensuring the stability of microtubules. However, when p-tau aggregates into double-helix fibers, it loses its ability to stabilize microtubules, and Neurofibrillary tangles (NFTs) form, finally resulting in neuronal death. The relationship between NFTs and another hallmark of AD, amyloid beta protein, has been debated. Still, evidence suggests that 
+dimers of amyloid beta protein, which is water soluble, can induce the hyperphosphorylation of Tau protein and causing neurodegenerative problems\cite{Liu2017}. In contrast, the cholinergic hypothesis posits that neurotoxicity from A$\beta$ oligomers affects acetylcholine (ACh), a neurotransmitter, release, leading to a synaptic loss in cholinergic neurons\cite{Francis1999}. This degeneration subsequently results in a decline in learning and memory. The oxidative stress hypothesis, inflammatory hypothesis, and metal ion hypothesis are also proposed as pathogeneses of AD\cite{Liu2017}.
+\vspace{\baselineskip}
+\\Although approximately 70\% of the etiological factors can be attributed to genetic components, various acquired factors, such as cerebrovascular diseases (CVD), diabetes mellitus (mainly type 2), hypertension, obesity, and dyslipidemia, significantly contribute to the risk of developing this devastating disease\cite{Green2003}. In some patients with Alzheimer's Disease, structural vascular abnormalities caused by CVD have been observed to account for ischemic changes\cite{Love2016}. Consequently, this reduces cerebral blood flow, the primary cause of cerebral hypoperfusion in AD. Epidemiological studies have revealed shared pathophysiological mechanisms between type 2 diabetes mellitus (T2DM) and AD\cite{Barbagallo2014}. Animal models have demonstrated that insulin deficiency can promote the accumulation of A$\beta$ in brain tissue and stimulate increased formation of p-tau. Moreover, the role of dyslipidemia, particularly hypercholesterolemia, in AD pathogenesis is increasingly recognized. Studies have indicated that cholesterol levels in individuals with AD are approximately 10\% higher than in healthy individuals \cite{Popp2013}. This alteration in cholesterol levels is primarily attributed to the impact of cholesterol on the integrity of the blood-brain barrier (BBB), which may become compromised with increasing cholesterol levels.
+\vspace{\baselineskip}
+\\AD's prevalence is projected to skyrocket in the coming decades, given the increasing global aging population\cite{Association2015}. Estimates suggest that by 2050, the figure for people suffered from AD could skyrocket to 13.8 million, with 7 million who are 85 years or older. The potential impact on public health, particularly in the United States, is concerning. Without the development of effective preventive measures, the number of individuals afflicted with AD dementia is anticipated to increase dramatically over the next 40 years\cite{Hebert2013}. In light of these alarming trends, understanding and addressing Alzheimer's Disease holds significant importance for all mammalian species, particularly humans. The pursuit of comprehensive understanding of the disease's mechanisms holds promise for developing effective treatments and presents the potential to mitigate the anticipated public health crisis\cite{Association2015}. Therefore, the significance of Alzheimer's Disease transcends the boundaries of medical science and necessitates broad-based, concerted efforts from multiple disciplines and stakeholders.
+\vspace{\baselineskip}
+\\In the current social context, AD has profoundly impacted individuals and families. As the disease progresses, the symptoms of Alzheimer's become increasingly severe, bringing about various cognitive disorders. In the early stage, patients may undergoing mild cognitive impairments, including memory loss, social withdrawal, mood swings, and difficulties with planning and problem-solving\cite{Pocnet2013}. In the middle stage, the memory deterioration progress fastens, resulting in damage in the brain's areas that control language, reasoning, sensory processing, and conscious thought\cite{AlzheimersAwarenessPreview2023}, leading to additional complications such as aphasia, apraxia, agnosia, visuospatial skills impairment, and executive dysfunction. In the terminal stage of AD, the parts of the brain that control bodily functions are affected mainly, such as motor coordination, bowel and bladder function, and even breathing\cite{Weiner2000}\cite{Tramutola2015}\cite{Bayles2000}. The disease is recognized for its association with a decreased lifespan due to the complications it induces, notably pneumonia. Among these complications, aspiration pneumonia emerges as the leading cause of mortality in the advanced stage of Alzheimer's Disease\cite{Kalia2003}. This condition is primarily characterized by diminished levels of consciousness, swallowing difficulties, and the loss of the gag reflex, resulting in severe symptoms such as fever, chills, fatigue, and dyspnea. Particularly for elderly individuals, these symptoms can have life-threatening implications. It is essential to recognize that not only do Alzheimer's patients suffer greatly from the disease, but the burden also extends to their caregivers, including family and friends. These caregivers face tremendous challenges and responsibilities in caring for the patients, significantly impacting their health. Studies have demonstrated that experience higher levels of distress, anxiety, stress, and depression than those who do not provide care\cite{Aguglia2004}. As the disease progresses, the burden on caregivers becomes even heavier, resulting in increased psychological and emotional strain and additional economic and social costs\cite{Adams2004}. Additionally, a study has shown caregivers exhibited notable reductions in the proportions of total T lymphocytes and helper T lymphocytes compared to the control group, alongside significantly lower ratios of helper T lymphocytes to suppressor T lymphocytes, further exacerbating the toll on their health\cite{Kiecolt-Glaser1987}.
+\vspace{\baselineskip}
+\\Alzheimer's Disease has far-reaching societal implications, particularly in the economic sphere. It stands as one of the top causes of mortality in individuals over the age of 65, a demographic that frequently necessitates specialized care\cite{Association2019}. The financial toll of addressing Alzheimer's is staggering, with current estimates placing it at around \$305 billion. As our population continues to age, projections suggest this number could exceed \$1 trillion\cite{Wong2020}. While we often account for direct expenditures like professional nursing, home-based medical care, and hospice services, the indirect expenses are frequently overlooked. These encompass not only diminished quality of life but also the unrecognized cost of informal caregiving. The dedication of time and money required to support those with AD cannot be understated, and it results in profound personal and societal challenges\cite{Wong2020}.
+\vspace{\baselineskip}
+\\Considering the disastrous impact of Alzheimer's disease on society, the research and development of specific medications to alleviate and potentially eradicate the symptoms of this disease is paramount. Currently, there are five FDA-approved medications for managing cognitive impairment and dysfunction in clinically symptomatic AD\cite{Long2019}. This consists of three cholinesterase inhibitors, namely donepezil, rivastigmine, and galantamine, along with an NMDA receptor modulator called memantine. Additionally, there is a combination therapy known as Namzaric, which includes both donepezil and memantine\cite{ProductNews2023}. While the mechanisms of action for the three cholinesterase inhibitors differ, they all aim to enhance the presence of acetylcholine at the synaptic junction\cite{Casey2010}. These inhibitors work by attaching to cholinesterases, thereby preventing them from breaking down acetylcholine. As a result, acetylcholine activity in the peripheral nervous system (PNS) increases, which may cause side effects like nausea, digestive discomfort, and diarrhea\cite{Birks1996}. However, the efficacy of cholinesterase inhibitors warrants further exploration, considering the notable individual variability in symptomatic improvement in AD patients. Concerning the NMDA receptor modulator, memantine works by inhibiting the release of the excitatory neurotransmitter glutamate, reducing its neurotoxicity. Nevertheless, whether memantine affects patients with mild to moderate AD remains uncertain, and its benefits in the latter stage of AD are relatively small\cite{McShane2019}. While these five drugs are widely used and accepted, they only palliate symptoms and cannot alter the outcome of the disease\cite{Qaseem2008}. Furthermore, numerous drugs have been developed, with billions of dollars invested, yet setbacks and failures significantly outweigh successes\cite{Mehta2017}. Recent reports indicate that pharmaceutical giant Pfizer has decided to halt research and discovery efforts for AD drugs, citing their perceived futility and costliness. Statistically, Alzheimer’s drugs fail at 99.6\%, making their success rate 47 times lower than drugs designed for cancer patients \cite{Daunert2017}. 
+\vspace{\baselineskip}
+\\Bamboo leaf flavonoids, particularly isoorientin as the primary component, have garnered significant attention in scientific research due to their wide range of biological activities. Iso-orientin, a yellow crystalline compound with a molecular formula of $C_{21}H_{20}O_{11}$ and a molecular mass of 448.38 g/mol, has demonstrated various bioactive properties, including antioxidant, anti-inflammatory, anti-apoptotic, and neuroprotective effects\cite{Ziqubu2020}. These effects are attributed to its ability to scavenge free radicals, reduce oxidative stress, and inhibit pro-inflammatory cytokines\cite{Kupeli2004}. In the context of AD research, the neuroprotective effects of isoorientin are particularly relevant, which show strong interactions with key proteins implicated in AD, such as acetylcholinesterase (AChE), cyclooxygenase-2 (COX-2), matrix metalloproteinase-8 (MMP8), and glycogen synthase kinase-3$\beta$ (GSK-3$\beta$)\cite{Tan2021}\cite{Rasool2018}. It exhibits high binding affinity and low binding energy with these proteins, suggesting its potential as a therapeutic agent. Moreover, in animal models, isoorientin has demonstrated promising effects in reversing synaptic long-term potentiation and spatial memory deficits\cite{Zhang2022}. Furthermore, isoorientin has been found to exert its neuroprotective effects by inhibiting histone deacetylase 6 (HDAC6), suggesting a potential epigenetic approach in treating AD\cite{DERELI-CALISKAN2021}. And studies have observed that isoorientin may alleviate dysbiosis in the oral and gut microbiota, indicating its potential role in modulating gut microbiota in the context of AD\cite{Rasool2018}. These various mechanisms of action contribute to the overall potential of isoorientin in treating and managing AD.
+
+\newpage
+\section{Materials and Methods}
+\subsection{Reagents, Instruments and apparatus}
+% Please add the following required packages to your document preamble:
+% \usepackage{booktabs}
+\begin{table}[h]
+\centering
+\renewcommand{\arraystretch}{1.43}
+\begin{tabular}{@{}ccc@{}}
+\toprule
+\textbf{Name(abbreviation)} & \textbf{Name(Full)}               & \textbf{Supplier}                                                  \\ \midrule
+BSA                         & Albumin from bovine serum         & Wuhan ChuChengZhengMao Science co., LTD \\
+DTT                         & DL-Dithiothreitol                 & Solarbio                                                           \\
+EDTA                        & Ethylene Diamine Tetraacetic Acid & China National Pharmaceutical Corporation Ltd.                          \\
+G250                        & Xylene brilliant cyaninG520       & China National Pharmaceutical Corporation Ltd.                          \\
+IAM                         & Iodoacetamide                     & Aladdin                                                            \\
+PMSF                        & Phenylmethanesulfonyl fluoride    & Xiya Reagent                                                       \\
+SDS                         & Sodium dodecyl sulfate            & China National Pharmaceutical Corporation Ltd.                          \\
+TEAB                        & Tetraethylammonium bromide        & Sigma                                                              \\
+Thiourea                    & Thiourea                          & China National Pharmaceutical Corporation Ltd.                          \\
+Tris                        & Tris                              & Solarbio                                                           \\
+Trypsin                     & Trypsin                           & Promega                                                            \\
+Urea                        & Urea                              & Sigma                                                              \\
+Protein marker              & /                                 & Fermentas                                                          \\
+Pyruvate                    & /                                 & China National Pharmaceutical Corporation Ltd.                          \\
+BCA quantitative kit        & /                                 & Beyotime Biotechnology                                             \\ \bottomrule
+\end{tabular}
+\caption{Reagents}
+\label{reagents}
+\end{table}
+% Please add the following required packages to your document preamble:
+% \usepackage{booktabs}
+\begin{table}[h]
+\centering
+\renewcommand{\arraystretch}{1.43}
+\begin{tabular}{@{}ccc@{}}
+\toprule
+\textbf{Name}                      & \textbf{Supplier}                     & \textbf{Model}  \\ \midrule
+Ultrasonic cell crusher            & Scientz Biotechnology Ltd.            & JY92-11N        \\
+High speed refrigerated centrifuge & Cence Instrument Development Co., LTD & TGL-20M         \\
+Vacuum freeze dryer instrument     & Jiaimu                                & CV 600          \\
+Electrophoresis apparatus          & Beijing 61 instrument factory         & DYY-6C          \\
+Electrophoresis tank               & Beijing 61 instrument factory         & DYCZ-24DN       \\
+ELIASA                             & Utrao Medical Equipment Co., LTD      & SM600           \\
+Mass spectrometer                  & Thermo Fisher Scientific              & Q Exactive HF-X \\
+Pipette                            & Eppendorf                             & /               \\ \bottomrule
+\end{tabular}
+\caption{Instruments and Apparatus}
+\label{instruments and apparatus}
+\end{table}
+\newpage
+\subsection{Protein extraction and digestion}
+Protein samples were mixed to create a Pool sample for Spectral Library construction. Each sample (20 $\mu$g of protein) underwent SDS-PAGE. All samples, including the mixed Pool samples, were then subjected to Trypsin digestion. 20 mM DTT was added and reacted at 37°C, followed by 25 mM IAA reaction at room temperature. UA concentration was reduced to $<$1.5 mM using NH4HCO3 buffer (50 mM). NH4HCO3 buffered Lys-C was added twice, followed by Trypsin, and incubated at 37°C for 16 hours. The sample was desalted, lyophilized, and reconstituted with 0.1\% FA. The peptide concentration was determined using OD280. Low-abundance peptides (100 $\mu$g) were collected after isolating the high-abundance peptides, and all fractions were collected using the HPRP method for grading. Peptides (200 ng) were mixed with the iRT standard for DDA mass spectrometry.
+
+\subsection{LC-MS/MS analysis and data analysis}
+The chromatographic separation for DDA analysis used the nanoliter flow rate HPLC system Easy nLC-1200 (ThermoFisher Scientific) with solution A, which comprises water containing 0.1\% formic acid, and solution B, an aqueous solution with 0.1\% acetonitrile, of which 84\% is acetonitrile. Chromatographic columns attain equilibrium through 95\% solution A. Samples were introduced into the Trap Column and subsequently flowed through a 25 cm tip-column at a rate of 300 nL/min. The gradient separation of solution B increased from 8\% to 30\% from 0 to 40 minutes, then from 30\% to 100\% from 40 to 50 minutes, and maintained 100\% from 50 to 65 minutes. The specimens were analyzed using a Q-Exactive HFX mass spectrometer from Thermo Scientific. Nanoscale high-performance liquid chromatography (HPLC) was applied prior to data-dependent acquisition (DDA) mass spectrometry. The analysis duration varied depending on the sample but was typically around 65 minutes. The detection was conducted in positive ion mode, assessing a first-stage mass-to-charge ratio (m/z) scan range of 300 to 1800. Instrument settings for this scan included a resolution of 60,000 at m/z 200, an automatic gain control (AGC) target of 3e6, and a maximum ion time (IT) of 50 milliseconds. After the 1-stage MS scan, 20 data-dependent MS2 scans were performed based on an inclusion list. In the second stage, the configuration included an isolation window of 1.6 Th, a resolution of 30,000 at m/z 200, maintained the identical AGC target of 3e6, with a maximum IT extended to 120 milliseconds. In MS2 scans, activation was achieved through higher-energy collisional dissociation (HCD) at a normalized collision energy setting of 27. In the context of DIA analysis, the peptide fragments were combined with iRT standard peptides. The chromatographic separation followed a comparable protocol to that of DDA. MS analysis was conducted on the Q-Exactive HFX spectrometer in positive ion mode, employing DIA data acquisition with 30 partitions for MS2 analysis. For this phase, the instrument parameters comprised a 30,000 resolution at m/z 200 and an AGC target of 3e6.IT was set to automatic to optimize the data collection. The MS2 scans were activated using HCD, employing a normalized collision energy of 30. The spectral data collected during this stage was in profile type.
+\vspace{\baselineskip}
+\\In this study, we conducted DDA and DIA mass spectrometry data analyses using Spectronaut (v16.2). We utilized the Swissprot-mouse-17144-20230103.fasta database, which consisted of 17144 sequences. For DDA, we employed stricttrypsin as the digestive enzyme and allowed for up to 2 missed cuts. Carbamidomethyl (C) underwent fixed modification, while Oxidation (M) and Acetyl (Protein N-term) experienced dynamic modifications. We considered proteins that met the filtering criterion of an FDR less than 1\% to be identified. For DIA, the parameters consisted of setting the 'retention time prediction type' to dynamic iRT, enabling 'interference on MS2 level correction,' enabling 'cross run normalization,' and establishing a 'Q Value cutoff' at 0.01 (equivalent to FDR$<$1\%). The resultant filtered data were acceptable for bioinformatic analysis downstream.
+
+\subsection{Bioinformatics analysis and candidate proteins screening}
+Each sample's MS raw data were processed with DIA-NN software, employing the MaxLFQ algorithm for identification and quantification analysis. See Appendix for related parameters and instructions. Standardized disposal and variation analysis were performed after the protein quantification.
+\vspace{\baselineskip}
+\\In this study, thorough functional annotation of identified proteins is conducted, including Gene Ontology (GO), KOG functional classification, KEGG pathway, protein domain, subcellular localization, and signal peptide (SignalP). Differential proteins in each group were enriched at four levels: GO classification, KOG functional classification, KEGG pathway, and protein domain. Enrichment analysis used hypergeometry to calculate the significance of the enrichment P-value relative to all identified proteins. Predictive analyses of subcellular locations and signaling peptides were also performed to better understand the physiological functions of the differential proteins. Detailed information is available in Appendix part of the report, including the analysis software, software version, and important parameters used in this project. NT5C1a protein was screened out as the sensitive one in the present study.
+
+\subsection{Double transgenic mice model construction}
+Ten Specific Pathogen Free (SPF) male mice were utilized in this study; ten of the mice were C57BL/6 males aged 8-10 weeks and were used as the control group, while the other ten mice were male double-transgenic (APP/PS1) SPF mice, also aged 8-10 weeks, and were utilized as the experimental group. The mice were routinely fed on an SPF animal platform at room temperature (250.5℃) and with a humidity of 55\%. The modeling began after 7 days of adaptive feeding. All the animals used in this study were approved by the Experimental Animal Ethics Committee (Changping District Life Science Park) (Ethics approval number ZYZC202307007S). C57BL/6 male mice and APP/PS1 male mice were randomly divided into 2 groups (4 groups of 5 mice in each group), which were: normal control group (no treatment), normal isoorientin intervention group, AD control group (no treatment), AD isoorientin intervention group (n=5). Drug intervention lasted for 8 weeks. Then the mice were killed by neck removal, and the brain tissue was collected, part of which was to be measured for proteomics (DIA), and part of which was fixed for 10\% formalin to be measured for special index staining.
+
+\subsection{Cell culturing and cell viability detection}
+In this study, the focus was on the separation and subsequent treatment of primary neuron cells, an essential step for studying neuron cell functions and their responses to various substances. In this study, the primary neuron cells and microglia were cultured in a specialized medium composed of 90\% Dulbecco's Modified Eagle's Medium (DMEM) and 10\% Fetal Bovine Serum (FBS). DMEM provides the essential nutrients required for cell growth and maintenance, while FBS supplies additional proteins and growth factors that support cell proliferation and overall health.
+\vspace{\baselineskip}
+\\Following successful cell culturing, the primary neuron cells and microglia were treated with four different types of flavonoids found in bamboo leaves. Flavonoids are a group of polyphenolic compounds that have been extensively studied for their potential health benefits.The aim of this study was to examine the impact of flavonoids on primary neuron cells and microglia viability. The outcome of these treatments and their impact on cell viability will provide valuable insights into the potential therapeutic uses of these bamboo leaf flavonoids in the context of neurobiology.
+
+\subsection{Embedded Isoorientin Nanoparticles Preparation}
+In this section of the study, we focused on the preparation of Oleanolic acid nanoparticles (UA-NPs) loaded with the compound isoorientin. The nanoparticles were synthesized through ultrasonic emulsification, a process that uses ultrasonic waves to create stable, fine dispersions of particles. The presence of isoorientin within the synthesized nanoparticles was verified using an Agilent 1290 liquid chromatograph under specific liquid phase conditions. The mobile phase of the chromatograph consisted of a mixture of 0.2\% formic acid in water (solution A) and acetonitrile (solution B). The mobile phase was run at a flow rate of 0.2 mL/min with a specific gradient pattern (from 30\% B to 98\% B and back to 30\% B) over a span of 9 minutes. An injection volume of 2µL was used, and the temperature of the column was maintained at 35 degrees Celsius.. The detection of isoorientin was performed at a wavelength of 330nm, and the retention time for isoorientin was determined to be 4.45 minutes. To confirm the incorporation of isoorientin into the nanoparticles, we utilized methanol to disrupt the nanostructures and subsequently analyzed the presence of isoorientin within them. Iso-orientin was successfully detected in the UA-NPs with a retention time of 4.45 minutes, indicating that the oleanolic acid nanoparticles were effectively loaded with isoorientin. This conclusion was supported by comparing the results with the isoorientin standard.
+
+\subsection{The expression level of candidate factor in mRNA and protein levels by q-PCR and WB}
+Following approved animal care procedures, adult mice were euthanized. Their brains were swiftly extracted and placed in chilled phosphate-buffered saline (PBS) for blood removal. The brain tissues were weighed and blended in chilled RIPA lysis buffer that included protease and phosphatase inhibitors from Sigma-Aldrich, maintaining a ratio of 100 mg tissue to 1 mL buffer. After homogenization, the mixture was centrifuged at 14,000 x g for 20 minutes at a temperature of 4°C. The resulting supernatant was secured at -80°C for future protein evaluation, while the leftover pellet was reserved for RNA extraction.
+\subsubsection{Protein anaylsis via Western Blot}
+For each sample, 40 $\mu$ g of protein was run on a 10\% SDS-PAGE gel. Following this, proteins were shifted onto a PVDF sheet provided by Millipore. The membrane was blocked for a day with 5\% skim milk in TBST. Next, it was treated with NT5C1a primary antibody and left overnight at 4 degree Celsius, then introduced to an HRP-bound secondary antibody at a dilution.
+\subsubsection{RNA anaylsis via qPCR Analysis}
+RNA was isolated from the previously mentioned pellet using the TRIzol agent by Invitrogen, adhering to the guidance provided by the manufacturer. 1 $\mu$g of this RNA was then converted into cDNA with the aid of SuperScript III Reverse Transcriptase, also from Invitrogen. The qPCR process was performed using the SYBR Green Master Mix and executed on a StepOnePlus Real-Time PCR instrument. The relative abundance of NT5C1a was determined using the $2^{-\Delta \Delta CT}$ approach, taking a standard housekeeping gene as a reference.
+
+
+
+\newpage
+\section{Results}
+\subsection{Results quality assessment}
+By using a box plot, not only can we see the dispersion degree of expression (abundance value) of a single sample, but also directly compare the overall expression situation of different samples. The violin plot, on the other hand, displays the distribution status and probability density of expression levels among samples. Combining box and violin plots can indirectly reflect the intra-group consistency of biological samples. The figure below shows the abundance value distribution of all normalized samples (\cref{abundance}). Biological replicate samples have closely related box and violin shapes.
+\begin{figure}[h]
+    \centering
+    \includegraphics{Results Figures/Abundance.png}
+    \caption{Violin plot of abundance. The different colors represent different sample groups.}
+    \label{abundance}
+\end{figure}
+\\Multivariate statistical methods are adept at streamlining high-dimensional data, capturing most of its inherent information while reducing complexity. Principal Component Analysis (PCA) stands out as an unsupervised technique for analyzing multi-dimensional data. It operates by converting a group of potential correlated factors into a set of orthogonal, or linearly independent, factors known as principal components. This technique often illuminates the inherent patterns among various variables using a limited number of these principal components. When PCA was applied to the three groups in our study, the first principal component (PC1) explained 35.63\% of the data variance, while the second (PC2) accounted for an additional 17.44\%. Combined, PC1 and PC2 encapsulated 53.07\% of the overall variance (\cref{fig:PCA}).
+\begin{figure}[htbp!]
+    \centering
+    \includegraphics[width=0.5\textwidth]{Results Figures/PCA.png}
+    \caption{2D PCA Plot.}
+    \label{fig:PCA}
+\end{figure}
+\newpage
+\subsection{Differential protein expression analysis}
+In this project, the criteria for significant differential protein selection are: (1) Repeated projects: When there are two sample groups, proteins with FC $>$ 1.5 or FC $<$ 0.6667 and a P-value $<$ 0.05 are defined as significantly differentially expressed proteins. When there are more than two sample groups, only a P-value $<$ 0.05 is required. (2) Non-repeated projects: When there are two sample groups, proteins with FC $>$ 1.5 or FC $<$ 0.6667 are defined as significantly differentially expressed proteins (\cref{differental analysis table}). All differential groups of significant differentially expressed protein statistics are shown by a figure (\cref{differential bar}).
+% Please add the following required packages to your document preamble:
+% \usepackage{booktabs}
+\begin{table}[h]
+\centering
+\renewcommand{\arraystretch}{1.43}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+\textbf{Compared Name} & \textbf{Up regulation} & \textbf{Down regulation} & \textbf{Total DEPs} \\ \midrule
+B\_vs\_A               & 8                      & 14                       & 22                  \\
+C\_vs\_A               & 4                      & 8                        & 12                  \\
+C\_vs\_B               & 5                      & 12                       & 17                  \\ \bottomrule
+\end{tabular}
+\caption{Statistical results of differential analysis}
+\label{differental analysis table}
+\end{table}
+\begin{center}
+Compared Name: Sample pairs being compared, where the former is compared to the latter.
+\\Up regulated: Number of upregulated differential proteins.
+\\Down regulated: Number of downregulated differential proteins.
+\\Total DEPs: Sum of up and down-regulated differential proteins.
+\end{center}
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.37\textwidth]{Results Figures/Bar of differential anaysis.png}
+    \caption{Statistical results of differential analysis}
+    \label{differential bar}
+\end{figure}
+Volcano plots provide a quick view of the difference in protein expression levels between two sample groups and the statistical significance of these differences. This plot is drawn by taking the log base 2 of the differential fold change and the absolute value of the log base 10 of the P-value (\cref{volcano}).
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics[width=0.37\textwidth]{Results Figures/volcano.png}
+    \caption{Volcano plot of differential proteins}
+    \label{volcano}
+\end{figure}
+\begin{center}
+    \textit{The x-axis represents the log2 of differential fold change, and the y-axis represents the -log10 P-value. Proteins with increased levels are denoted by red dots, while those with decreased levels are marked in green.}
+\end{center}
+For easy observation of different expression patterns of different differential proteins in different samples, the proteins are subjected to z-score normalization, followed by heatmap plotting. Row-wise clustering can directly determine which differential proteins have similar expression patterns, while column-wise clustering can judge the reproducibility between samples. All differential groups of significant differentially expressed proteins are combined, and then a clustered heatmap is drawn as described  (\cref{heatmap}).
+\begin{figure}[!htbp]
+    \centering
+    \begin{subfigure}{0.4\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{Results Figures/Differential protein cluster heatmap.png}
+    \caption{Differential protein cluster heatmap example}
+    \label{heatmap}
+    \end{subfigure}%
+    \begin{subfigure}{0.4\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{Results Figures/all heatmap.png}
+    \caption{All differential protein cluster heatmap}
+    \label{all heatmap}
+    \end{subfigure}%
+    \hfill
+    \caption{Heatmaps}
+\end{figure}
+\\Using a Venn diagram, one can see the unique and shared significantly differentially expressed proteins and their distribution among different differential groups. For 5 or fewer differential groups, the relationship between different group differential proteins is shown using a Venn diagram (\cref{differential venn}). For more than 5 differential groups, a petal diagram is used.
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics[width=0.35\textwidth]{Results Figures/Differential protein Veen Diagram.png}
+    \caption{Differential protein Venn Diagram}
+    \label{differential venn}
+\end{figure}
+\subsection{Bioinformatics analysis: Functional annotation of differentially expressed proteins}
+For the three primary classifications, all secondary GO entries annotated by differentially expressed proteins were counted. The GO classification statistics of the differentially expressed proteins are as shown in the bar chart (\cref{GO Classification bar}).
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics{Results Figures/GO Classification bar.png}
+    \caption{Bar Chart of GO Classification. The x-axis represents the secondary GO entries, the y-axis represents the number of differentially expressed proteins for that GO entry, and the different colors of the bars indicate different primary classifications.}
+    \label{GO Classification bar}
+\end{figure}
+\\For the three primary classifications, all secondary GO entries annotated by upregulated and downregulated differentially expressed proteins were counted. The results are shown in the bar chart (\cref{regulate bar}).
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics{Results Figures/Regulate bar.png}
+    \caption{Up and Down Regulated GO Classification Bar Chart. The secondary GO entries are represented by the x-axis, the number of differentially expressed proteins is shown by the y-axis, and the bars are color-coded to indicate up and down regulation.}
+    \label{regulate bar}
+\end{figure}
+\\Cells are highly ordered structures with various compartments, such as the nucleus, Golgi apparatus, endoplasmic reticulum, mitochondria, cytoplasm, and cell membrane. Proteins are synthesized in ribosomes and then transported to specific organelles or secreted out of the cell, and their correct localization is vital for cellular functions. Subcellular localization predictions for prokaryotic and eukaryotic organisms use PSORTb and WoLF PSORT software, respectively. The figure for differentially expressed proteins in each subcellular compartment is shown in the pie chart (\cref{subcellular pie}). The subcellular localization statistics for differentially expressed proteins in each group are presented as a bar chart (\cref{subcellular regulate bar}).
+\begin{figure}[!htbp]
+    \centering
+    \begin{subfigure}{0.4\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{Results Figures/Subcellular Localization Pie Chart.png}
+    \caption{Subcellular Localization Pie Chart}
+    \label{subcellular pie}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}{0.4\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{Results Figures/subcellular regulate bar.png}
+    \caption{Comparative Bar Chart of Up and Down Regulated Subcellular Localization}
+    \label{subcellular regulate bar}
+    \end{subfigure}%
+    \hfill
+    \caption{Subcellular Localization Analysis}
+\end{figure}
+\subsection{Functional enrichment of differentially expressed proteins}
+The top 50 GO-Terms based on P-value rankings (ascending) are shown in the bar chart (\cref{enrichment bar}). The top 20 GO-Terms based on P-value rankings (ascending) are displayed in the bubble chart (\ref{enrichment bubble}).
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.5\textwidth]{Results Figures/GO Enrichment Bar Chart.png}
+    \caption{Enrichment Bar Chart}
+    \label{enrichment bar}
+\end{figure}
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics[width=0.5\textwidth]{Results Figures/GO Enrichment Bubble Chart.png}
+    \caption{GO Enrichment Bubble Chart. The bubble colors (from blue to red) represent the decreasing P-value, with red being the most statistically significant.}
+    \label{enrichment bubble}
+\end{figure}
+\newpage
+A topGO Directed Acyclic Graph (DAG) is used to visually represent the hierarchy of enriched GO terms (\cref{DAG}).
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.35\textwidth]{Results Figures/DAG.png}
+    \caption{GO Enrichment DAG}
+    \label{DAG}
+\end{figure}
+\begin{center}
+    \textit{Note: Each node represents a GO term. Rectangles represent the top 10 enriched terms, while ellipses represent included nodes. Colors range from bright yellow (less significant) to dark red (more significant), with white being non-significant.}
+\end{center}
+\subsection{Differentially expressed protein interaction network}
+Utilizing the protein interaction database StringDB (http://string-db.org/) for protein-protein interaction (PPI) analysis: If the database contains the specific species in question, we directly extract the protein sequences of that species. If the database does not have that species, we extract the protein sequences of a closely related species. Following this, we perform a BLAST comparison of the differentially expressed protein sequences with the extracted sequences. Based on a confidence score of greater than 400 (medium confidence), we derive the interaction relationships of the differentially expressed proteins. Subsequently, we use R packages, specifically qgraph for static network visualization and networkD3 for dynamic network visualizations (\cref{DEP interaction}). The static PPI interaction network result is shown below. For the dynamic network visualization, please refer to the folder titled "Differentially Expressed Protein Interaction Analysis Results." The derived network relationships can be directly imported into the Cytoscape software for visualization and editing.
+\begin{figure}[h]
+    \centering
+    \includegraphics{Results Figures/Differentially Expressed Protein Interaction Network.png}
+    \caption{Differentially Expressed Protein Interaction Network}
+    \label{DEP interaction}
+\end{figure}
+\begin{center}
+    \textit{Note: Each node in the interaction network represents a protein. Node colors change from red to blue, indicating the change from upregulation to downregulation. For sample groups with three or more samples, all nodes are red. Line thickness indicates the confidence level of interactions.}
+\end{center}
+\vspace{\baselineskip}
+Eventually, following the comprehensive proteomic data collection using both DIA and DDA methodologies, and subsequent bioinformatic analysis, the protein \textbf{Nt5c1a} emerged as a significant entity.
+\newpage
+\subsection{Isoorientin as the primary active compound in bamboo leaf flavonoids}
+When administered at a relatively low concentration of 10µM, isoorientin demonstrated a potent bioactivity and efficacy, maintaining cell viability above 80\% and with statistical significance (p$<$0.05) (\cref{cell viability}). Additionally, the detection markers for glial fibrillary acidic protein (GFAP) and ionized calcium-binding adapter molecule 1 (Iba-1) both yielded positive indications, suggesting an active role of isoorientin in modulating primary neuron cell and microglial cell responses. Furthermore, the treatment with isoorientin appears to reduce the adhesion properties of A$\beta$, as evidenced by the improved staining patterns (\cref{microscope}).
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics{Results Figures/cell viability.png}
+    \caption{Cell Viability Analysis}
+    \label{cell viability}
+\end{figure}
+\begin{center}
+    \textit{A graphical representation detailing the percentage viability of cells upon exposure to different concentrations of isoorientin. Effectiveness is denoted as cell viability$>$80\% and p$<$0.05.}
+\end{center}
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics[width=0.65\textwidth]{Results Figures/microscope fig.png}
+    \caption{GFAP/Iba-1 and Amyloid$\beta$ Detection Exposure}
+    \label{microscope}
+\end{figure}
+\newpage
+\subsection{Enhanced efficacy of nano-embedded formulations}
+High-performance liquid chromatography (HPLC) assays provided definitive evidence for the presence of embedded isoorientin (\cref{HPLC}). When isoorientin is incorporated within the nano-embedded formulation, a marked enhancement in its efficacy is observed. Notably, with the embedded isoorientin, effective responses are achieved at concentrations as low as 5$\mu$M for both primary neuron cells and microglia. Optimal responses are witnessed at concentrations of 10$\mu$M for primary neuron cells and 50$\mu$M for microglia. However, it's crucial to underscore that there is a slight uptick in the toxic reactions associated with the nano-embedded formulation when compared to its unembedded counterpart (\cref{embeded cell viability}).
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics{Results Figures/HPLC.png}
+    \caption{HPLC result of unembedded and embedded isoorientin}
+    \label{HPLC}
+\end{figure}
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics{Results Figures/embeded cell viability.png}
+    \caption{Cell Viability in Response to Isoorientin Concentrations}
+    \label{embeded cell viability}
+\end{figure}
+\begin{center}
+    \textit{Upper panel (Primary Neuron Response) showcases the viability of primary neuron cells across varying concentrations of embedded and unembedded isoorientin. Lower panel (Microglial Response) illustrates the microglial cell's viability under similar conditions.}
+\end{center}
+\subsection{Embedded isoorientin influence on Nt5c1a expression at both mRNA and protein levels}
+Western blot analysis revealed a markedly diminished band intensity for Nt5c1a in the Alzheimer's disease murine model. Remarkably, upon treatment with embedded isoorientin, the intensity of the Nt5c1a band increased to a level that was nearly comparable to that of the normal control group. As a loading control, $\beta$-actin demonstrated consistent band intensities across both control and experimental groups, confirming the specificity of observed differences in Nt5c1a expression. Quantitative PCR assessments further substantiated these findings at both protein and mRNA expression levels. At the mRNA level, AD mice treated with embedded isoorientin exhibited an expression level of Nt5c1a that was approximately twice that of untreated AD mice. More strikingly, at the protein level, the expression was found to be nearly three times higher in the isoorientin-treated group compared to the untreated AD group. However, it should be noted that despite this significant improvement, the expression levels in the treated AD mice remained considerably lower than in the normal controls. An unexpected observation was that normal mice treated with embedded isoorientin also demonstrated an elevated expression level of Nt5c1a compared to their untreated counterparts (\cref{WB and qPCR}).
+\begin{figure}
+    \centering
+    \includegraphics[width=0.7\textwidth]{Results Figures/WB and qPCR.png}
+    \caption{WB and qPCR on Nt5c1a Expression}
+    \label{WB and qPCR}
+\end{figure}
+
+
+\newpage
+\section{Discussion}
+Traditional Chinese Medicine (TCM) has been recognized for its medicinal properties and has been utilized for millennia. The therapeutic effects attributed to TCM encompass a wide range of applications, including the management of depression, cerebrovascular diseases and more \cite{guo2015analysis}. These effects are mainly based on uncharacterized substances or extracts from herbs, which have demonstrated antioxidant, anti-inflammatory, antihyperlipidemic, hepatoprotective, and antidiabetic properties, among others \cite{mahajan2013phytopharmacological}. AD is a neurodegenerative disorder that has been a focal point of research in relation to TCM. For instance, Astragalin, a natural flavonoid found in certain Chinese medicines, has been certified to ameliorate cognitive dysfunction in AD models \cite{matsumoto2002oral}. This compound was found to diminish A$\beta$ plaque deposition in the brains of APP/PS1 mice, a model for AD, and reduce A$\beta$ levels in the serum. The neuroprotective effects of Astragalin were attributed to its ability to activate autophagy in hippocampal neurons and inhibit the PI3K/Akt-mTOR signaling pathway \cite{yang2023neuroprotective}. Flavonoids, such as scutellarein, another kind of compound derived from TCM, have also been investigated for their potential therapeutic effects in AD \cite{zeng2018scutellarin}. Scutellarein was found to be protective against A$\beta$-induced AD-like pathology. Specifically, it downregulated apoptosis of hippocampal cells, inhibited A$\beta$-induced cognitive impairment, suppressed hippocampal neuroinflammation, and inhibited the activation of the NF-$\kappa$B pathway \cite{baluchnejadmojarad2018scutellarin}. The intersection of TCM and modern scientific methodologies offer a promising avenue for novel therapeutic strategies. Our study concentrates on the extraction of flavonoids from bamboo leaves and their potential therapeutic implications for AD, exemplifies this synergy. The findings not only underscore the potential of integrating traditional wisdom with contemporary research, but also illuminate the intricate molecular pathways underlying AD.
+\vspace{\baselineskip}
+\\Our research was anchored in the rigorous construction of animal models, which provided invaluable insights into the physiological and molecular impacts of our interventions. These models, especially exposing to bamboo leaf flavonoids, exhibited significant physiological changes, suggesting the therapeutic potential of these compounds. Detailed observations, including body weight fluctuations, liver and kidney function alterations, and overall health status, served as critical indicators of the flavonoids' effects. These preliminary findings hint at the profound influence of isoorientin on these physiological parameters, setting the stage for more in-depth molecular investigations. Proteomic analysis and bioinformatics indicate that Nt5c1a plays roles in preventing AD progression. Nt5c1a's extensive association with numerous biological processes, cellular components, and molecular functions positions it as a potentially pivotal protein in cellular physiology. Its specific ties to brain-related functions suggest that any perturbations in its expression or function could have ripple effects across various cellular pathways, potentially exacerbating or even initiating the intricate pathology observed in neurodegenerative diseases like AD. Simultaneously, the extraction of flavonoids from bamboo leaves, especially isoorientin, offers a promising avenue for the full utilization of bamboo resources in China. This approach not only provides a theoretical basis for the development and use of the leaves of the bamboo plant as a medicine. but also aligns with the principles of sustainability and holistic health inherent in TCM.
+\vspace{\baselineskip}
+\\Venturing deeper into the mechanisms underlying AD progression, our study was among the first to unveil key findings from our series of experiments. Isoorientin's demonstrated ability to influence neuronal and microglial cell responses is undeniably vital. However, its potential therapeutic implications might be even more expansive. The compound's observed interference with the adhesion properties of A$\beta$, a well-established hallmark of AD, suggests a multi-pronged mode of action. This interference could potentially disrupt the cascade of events leading to A$\beta$ aggregation, a critical step in AD progression. Furthermore, the safety profile of isoorientin, as officially approved by the National Health and Family Planning Commission, combined with its cost-effectiveness, makes it an attractive candidate for further research and potential therapeutic applications. The transformative potential of nanotechnology in drug delivery is exemplified by the enhanced efficacy of nano-embedded isoorientin. By potentially facilitating targeted delivery and enhancing cellular uptake, nano-embedding could revolutionize how drugs are delivered, maximizing therapeutic outcomes while minimizing adverse effects. However, the journey is not without its challenges. The observed toxicity with the nano-embedded formulation underscores the intricate balance between innovation and safety. This approach also aligns with the modernization of TCM, where ancient wisdom meets modern technology to create potent and effective therapeutic solutions.
+\vspace{\baselineskip}
+\\The observed impact of embedded isoorientin on Nt5c1a expression furnishes a tantalizing hint of a potential therapeutic axis. The restoration of Nt5c1a levels in the AD mouse model upon treatment with embedded isoorientin suggests a potential upstream action of the compound, either directly modulating Nt5c1a or influencing its regulators. This discovery opens a plethora of research avenues: Are there direct interactions between isoorientin and Nt5c1a? Could other compounds mimic or enhance these effects? And crucially, could this newly discovered axis be the key to a new class of AD therapeutics?
+\vspace{\baselineskip}
+\\The biochemical evidence from our study offers some intriguing answers, especially in the context of the Alzheimer's disease mouse model. Our Western blot analysis provided a compelling snapshot of the Nt5c1a expression landscape in the AD mouse model. The diminished band intensity for Nt5c1a in untreated AD mice underscores the protein's potential downregulation in the disease state. Nevertheless, the introduction of embedded isoorientin painted a different picture. The treated AD mice exhibited a resurgence in Nt5c1a expression, with band intensities approaching those seen in normal control mice. This observation suggests a potential modulatory effect of embedded isoorientin on Nt5c1a expression. The consistency of $\beta$-actin band intensities across both control and experimental groups further solidifies the credibility of our findings, eliminating potential experimental artifacts or non-specific effects. Diving deeper into the molecular intricacies, our quantitative PCR assessments echoed the Western blot findings but added another layer of depth. At the mRNA level, the expression of Nt5c1a in AD mice treated with embedded isoorientin was approximately double that of their untreated counterparts. This upregulation was even more pronounced at the protein level, with a nearly threefold increase in Nt5c1a expression in the treated group. However, it's essential to temper our enthusiasm with a dose of reality. Despite the marked improvement in Nt5c1a expression upon isoorientin treatment, the levels in the treated AD mice still lagged behind those in normal controls. This observation underscores the complexity of AD pathology and suggests that while isoorientin offers therapeutic promise, it may not be a panacea. An unexpected twist in our findings was the elevated Nt5c1a expression in normal mice treated with embedded isoorientin. This observation raises intriguing questions about the broader physiological roles of isoorientin and Nt5c1a and their potential interactions in non-disease states.
+\vspace{\baselineskip}
+\\In summary, this study confirmed that nano-embedded isoorientin has therapeutic effects on treating AD. Animal models revealed significant physiological changes upon exposure to these flavonoids, with isoorientin showing promise in modulating neuronal responses and interfering with A$\beta$ adhesion properties. The study also highlighted the enhanced efficacy of nano-embedded isoorientin in drug delivery. Notably, embedded isoorientin impacted the expression of Nt5c1a, a protein associated with AD, suggesting a potential therapeutic axis. However, isoorientin treatment improved Nt5c1a expression in AD mice, it did not match levels in normal controls, indicating the compound's potential but not as a complete solution, requiring further research.
+
+\section{Conclusion}
+The rich heritage of Traditional Chinese Medicine continues to illuminate novel avenues for contemporary medical research. Our study firmly establishes the intersection of TCM and modern biomedical research, elucidating the potential therapeutic capabilities of flavonoids extracted from bamboo leaves, specifically isoorientin, in AD clinical treatment. Through rigorous animal model constructions and in-depth molecular investigations, we've provided evidences that nano-embedded isoorientin exerts significant therapeutic effects in AD. Notably, the effect of isoorientin in modulating Nt5c1a, a protein implicating in AD pathology, presents a promising lead for future investigations.
+\vspace{\baselineskip}
+\\However, while our findings highlight the therapeutic potentials of isoorientin in AD management, it's clear that there's no one-size-fits-all solution to this complex neurodegenerative disorder. Although the treated AD mice exhibited improvements in Nt5c1a expression, the levels still did not match those in normal control ones, suggesting that further investigations and possibly combination therapies might be crucial. The elevated Nt5c1a expression in normal mice post-isoorientin treatment further underlines the need for comprehensive understanding and potential broader physiological implications of these interactions.
+\vspace{\baselineskip}
+\\In the pursuit of sustainable and effective therapeutics for AD, the fusion of ancient wisdom and cutting-edge science offers great hope. Our study paves the way for further exploration, seeking to harness the full potential of isoorientin and other flavonoids, not only for AD but possibly for other neurodegenerative conditions. As we venture further into the intricate maze of AD pathology, it becomes increasingly evident that the lessons from nature, embodied in TCM, combined with modern scientific rigor, can light our path toward groundbreaking therapeutic solutions.
+
+\newpage
+\printbibliography
+\newpage
+\appendix
+\section{Protein Quantification Methodology}
+\subsection{Quantification principle of search software}
+\textbf{DIA-NN} software protein quantification is achieved by the \textbf{MaxLFQ} algorithm. The quantification principle is as follows: 
+
+1. For a study with N experiments (samples) and a protein with M quantifiable peptides (Razor+Unique), compute the logarithmized intensity ratio between samples i and j for each peptide $p\in [1, M]$ using the formula: 
+$$r_{i,j}(p) = \log\frac{I_i(p)}{I_j(p)} = \log I_i(p) - \log I_j(p)$$  
+Where $I_i(p)$ is the signal intensity of peptide p in sample i. If the peptide ion does not exist in samples i or j, the respective logarithm value is not computed.  
+    
+2. The linear relationship of a protein between two samples is represented by the median logarithmized intensity ratio of its specific peptides:  
+    $$x_i - x_j = Median(r_{i,j}(p))$$
+Where $x_i$ denotes the logarithmized protein intensity.  
+    
+3. For the given N experiments (samples), formula 2 can be displayed in matrix form: $A_x = b$.  The solution of the formula 2 can be efficiently achieved by Cholesky decomposition to get the logarithmized protein intensity \( x_i \). Subsequently, the protein intensity in experiment i is \( e^{x_i} \).  
+For projects with only one experiment (sample), the MaxLFQ algorithm cannot be applied, and the software automatically resorts to the Top-N algorithm for quantification.  
+
+\subsection{Standardization} 
+After protein quantification by the search software, it's essential to extract the Intensity of each protein in different samples from the search results. Following this, both intra-sample and inter-sample standardization are performed sequentially through centralization transformation to obtain the relative quantification value (R) of proteins in different samples. The computation formula is:  
+$$r_{ij} = \frac{I_{ij}}{Median(I_j)}$$
+$$R_{ij} = \frac{r_{ij}}{Median(r_i)}$$
+Here, i denotes the sample, j represents the protein, r stands for the intra-sample normalized relative quantification value, and R represents the value after intra-sample normalization followed by inter-sample normalization.  
+
+\subsection{Differential Analysis}
+After normalization, a differential quantification analysis is conducted on the proteins to screen for differentially expressed proteins across different sample groups (biological replicates are considered as the same sample group). Common statistical methods in proteomics differential analysis include parametric tests and non-parametric tests. Depending on the actual data, a specific differential test method can be chosen. For projects with biological replicates, if there are two sample groups for differential grouping, the mean ratio of all biological replicates' quantification values for each protein is taken as the difference multiple (FC, Fold Change). The t-test is used for differential testing, and the corresponding P-value is computed. If there are more than two sample groups for differential grouping, ANOVA is used for differential testing, and the related P-value is computed. For non-replicate projects with only two samples in the differential grouping, only FC can be computed, and P-value cannot be calculated. If hypothetical testing for P-value is required, the BH method is commonly used to compute the Adjusted P-value.
+% Please add the following required packages to your document preamble:
+% \usepackage{booktabs}
+\begin{table}[h]
+\centering
+\renewcommand{\arraystretch}{1.43}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+\textbf{Database}         & \textbf{Peptides} & \textbf{Identified Proteins} & \textbf{Quantification Proteins} \\ \midrule
+\multicolumn{1}{c}{17144} & 61863             & 4786                         & 4786                             \\ \bottomrule
+\end{tabular}
+\end{table}
+\footnote{Prianichnikov, Nikita, Heiner Koch, Scarlet Koch, Markus Lubeck, Raphael Heilig, Sven Brehmer, Roman Fischer, and Jürgen Cox. 2020. “MaxQuant Software for Ion Mobility Enhanced Shotgun Proteomics.” Molecular \& Cellular Proteomics 19 (6). ASBMB: 1058–69.}
+
+\newpage
+\section{Analyze software list and version}
+% Please add the following required packages to your document preamble:
+% \usepackage{booktabs}
+\begin{table}[h]
+\centering
+\renewcommand{\arraystretch}{1.43}
+\begin{tabular}{@{}llll@{}}
+\toprule
+\textbf{Analysis}            & \textbf{Software}   & \textbf{Version}      & \textbf{Parameter}                                \\ \midrule
+Mass spectrum data analysis  & Spectronaut         & v16.2                 & Section 2.3                                       \\
+Sequence alignment           & Diamond             & v2.0.9                & -e 1e-5 -k 1 –max-hsps 1 –more-sensitive          \\
+Domain annotation            & Interproscan        & v5.59-91.0            & Default                                           \\
+ggplot visualization diagram & ggplot2             & 3.3.6 (R 4.2.0)       & Default                                           \\
+Correlation analysis         & corrplot            & 0.92 (R 4.2.0)        & Default                                           \\
+PCA                          & stats::prcomp       & 4.2.0 (R 4.2.0)       & Default                                           \\
+Kmeans                       & stats::kmeans/vegan & 4.2.0\&2.6.2 (R 4.2.0) & Default                                           \\
+Enrichment analysis          & clusterProfiler     & 4.4.4 (R 4.2.0)       & Pearson                                           \\
+Clustering heatmap           & ComplexHeatmap      & 2.12.0 (R 4.2.0)      & scale = row                                       \\
+Venn diagram                 & VennDiagram         & 1.7.3 (R 4.2.0)       & Default                                           \\
+Petalogram                   & plotrix             & 3.8.2 (R 4.2.0)       & Default                                           \\
+GO annotation                & topGO               & 2.48.0 (R 4.2.0)      & Default                                           \\
+PPI interaction 3D           & networkD3           & 0.4 (R 4.2.0)         & Default                                           \\
+PPI interaction map          & igraph/qgraph       & 1.3.5\&1.9.2 (R 4.1.3) & Default                                           \\
+WPCNA                        & WGCNA               & 1.69 (R 3.5.1 )       & X.WPCNA/1. soft threshold selection/parameter.txt \\ \bottomrule
+\end{tabular}
+\end{table}
+
+\newpage
+\section{Acknowledgement}
+\\\textbf{Prof. Li}'s contribution to our project was instrumental. Providing us access to lab facilities for our animal experiments was invaluable. Additionally, his astute suggestions not only enriched the content of this essay but also brought a level of academic rigor that elevated our work to a professional plateau. 
+
+
+\vspace{\baselineskip}
+\end{document}
